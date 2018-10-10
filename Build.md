@@ -1,0 +1,49 @@
+# Build
+
+1. Checkout repository
+
+```sh
+$ git clone https://github.com/kameleon-project/kameleon.git
+$ cd kameleon
+$ git submodule init
+$ git submodule update
+$ npm install
+```
+
+2. Build
+
+```sh
+# build default target (kameleon-core)
+$ make
+
+# or specify target
+$ make TARGET=stm32f4discovery
+```
+
+You can find `kameleon.elf`, `kameleon.bin` in `/build` folder.
+
+3. Flash
+
+If you are using `kameleon-core` target, then flash as below:
+
+```sh
+$ make flash
+# or
+$ st-flash write build/kameleon.bin 0x8000000
+```
+
+4. Connect via Terminal
+
+You can use REPL via terminal program.
+
+```sh
+# Press RESET button on board
+
+# for MacOS
+$ screen /dev/tty.usbmodem? 115200
+
+# or for Linux
+$ sudo screen /dev/ttyACM? 115200
+
+# To quit the screen session, press ctrl+a, k, y.
+```
