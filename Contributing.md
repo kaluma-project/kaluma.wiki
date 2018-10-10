@@ -1,3 +1,32 @@
+Development Settings
+====================
+
+Required packages:
+* __GNU ARM Toolchain__ (6-2017-q1-update) : https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+
+```bsh
+# macOS install example
+
+# download gcc-arm-none-eabi
+$ mkdir /usr/local/gcc-arm
+$ tar -xjf gcc-arm-none-eabi-6-2017-q1-update-mac.tar.bz2 -C /usr/local/gcc-arm
+
+# Update .bash_profile
+export PATH="/usr/local/gcc-arm/gcc-arm-none-eabi-6-2017-q1-update/arm-none-eabi/bin:/usr/local/gcc-arm/gcc-arm-none-eabi-6-2017-q1-update/bin:$PATH"
+
+# Check install
+$ arm-none-eabi-gcc --version
+```
+
+* __ST-Link tool__ : https://github.com/texane/stlink
+* __CMake__
+* __Node.js__ : https://nodejs.org
+
+Recommended tools:
+* Visual Studo Code: https://code.visualstudio.com/
+* VSCode Extensions: `C/C++`, `Native Debug`, `cpplint`
+
+
 C coding styles
 ===============
 
