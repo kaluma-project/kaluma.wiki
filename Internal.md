@@ -44,3 +44,6 @@ To port to a new hardware, HNI (Hardware neutral interfaces - `/include/port/*.h
 3. Create a makefile `Make.def`.
 4. Place driver libraries in `targets/drivers` if needed.
 
+## Entry point
+
+`src/main.c` is the entry point.
