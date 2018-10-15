@@ -1,13 +1,15 @@
 # Build
 
+Currently only Linux (Ubuntu) or macOS are possible for build.
+
 ### Prerequisite
 
 - [GNU ARM Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) (6-2017-q1-update)
 - [Node.js](https://nodejs.org)
-- [Git](https://git-scm.com)
+- [ST-Link tool](https://github.com/texane/stlink)
+- [CMake](https://cmake.org/)
 
-
-1. Checkout repository
+### Checkout repository
 
 ```sh
 $ git clone https://github.com/kameleon-project/kameleon.git
@@ -17,7 +19,7 @@ $ git submodule update
 $ npm install
 ```
 
-2. Build
+### Build
 
 ```sh
 # build default target (kameleon-core)
@@ -29,7 +31,7 @@ $ make TARGET=stm32f4discovery
 
 You can find `kameleon.elf`, `kameleon.bin` in `/build` folder.
 
-3. Flash
+### Flash
 
 If you are using `kameleon-core` target, then flash as below:
 
@@ -39,7 +41,7 @@ $ make flash
 $ st-flash write build/kameleon.bin 0x8000000
 ```
 
-4. Connect via Terminal
+### Connect via Terminal
 
 You can use REPL via terminal program.
 
