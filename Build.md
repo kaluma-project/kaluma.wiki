@@ -1,6 +1,6 @@
 # Build
 
-Currently only Linux (Ubuntu) or macOS are possible for build.
+Currently only Linux (Ubuntu) and macOS are possible for build.
 
 ### Prerequisite
 
