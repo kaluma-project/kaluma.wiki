@@ -1,5 +1,12 @@
 # Build
 
+### Prerequisite
+
+- [GNU ARM Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) (6-2017-q1-update)
+- [Node.js](https://nodejs.org)
+- [Git](https://git-scm.com)
+
+
 1. Checkout repository
 
 ```sh
