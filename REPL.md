@@ -13,3 +13,5 @@ $ sudo screen /dev/ttyACM? 115200
 
 # To quit the screen session, press ctrl+a, k, y.
 ```
+
+For Windows, [PuTTY](https://www.putty.org/) can be used as a terminal.
