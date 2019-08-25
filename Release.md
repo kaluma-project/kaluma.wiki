@@ -7,4 +7,4 @@ Release
 
 ## Release assets
 
-All compiled binaries for all Kameleon-compatible boards should be uploaded as release assets. The unique identifier should be used for the asset file names. (ID of Kameleon Core is `kameleon-core`, so the asset file name for Kameleon Core board is `kameleon-core.bin`)
+All compiled binaries for all Kameleon-compatible boards should be uploaded as release assets. The unique identifier should be used for the asset file names. (ID of Kameleon Core is `kameleon-core`, so the asset file name for Kameleon Core board is `kameleon-core.bin` and `kameleon-core.hex`)
