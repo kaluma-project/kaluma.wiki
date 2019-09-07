@@ -7,7 +7,8 @@ Release
    - [Semver](https://semver.org/) should be used for version name. (e.g. `1.0.0-beta.1`, `1.0.0`, `1.1.0`, ...)
 2. Build all binaries (**.bin**, **.hex**) for all [official targets](Supported-Targets). (e.g. **kameleon-core**).
 3. Push all commits.
-4. Create a release in Github repository.
+4. Check corresponding milestone is 100% done, and close it.
+5. Create a release in Github repository.
    - Release name: e.g.) `1.0.0`
    - Tag name: e.g.) `v1.0.0`
    - Enter release note.
