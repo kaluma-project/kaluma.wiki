@@ -1,7 +1,5 @@
-Release
-=======
-
-## Release process
+Release Process
+===============
 
 1. Set version name `CONFIG_KAMELEON_VERSION` in `/include/kameleon_config.h`.
    - [Semver](https://semver.org/) should be used for version name. (e.g. `1.0.0-beta.1`, `1.0.0`, `1.1.0`, ...)
