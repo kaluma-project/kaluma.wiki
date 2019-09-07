@@ -5,7 +5,7 @@ Release
 
 1. Set version name `CONFIG_KAMELEON_VERSION` in `/include/kameleon_config.h`.
    - [Semver](https://semver.org/) should be used for version name. (e.g. `1.0.0-beta.1`, `1.0.0`, `1.1.0`, ...)
-2. Build all binaries (**.bin**, **.hex**) for all targets (**kameleon-core**).
+2. Build all binaries (**.bin**, **.hex**) for all [official targets](Supported-Targets). (e.g. **kameleon-core**).
 3. Push all commits.
 4. Create a release in Github repository.
    - Release name: e.g.) `1.0.0`
