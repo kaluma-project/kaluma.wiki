@@ -1,9 +1,17 @@
 Release
 =======
 
-## Release name
+## Release process
 
-[Semantic Versioning](https://semver.org/) should be used for release name. (e.g. `1.0.0-beta.1`, `1.0.0`, `1.1.0`, ...)
+1. Set version name `CONFIG_KAMELEON_VERSION` in `/include/kameleon_config.h`.
+   - [Semver](https://semver.org/) should be used for version name. (e.g. `1.0.0-beta.1`, `1.0.0`, `1.1.0`, ...)
+2. Build all binaries (**.bin**, **.hex**) for all targets (**kameleon-core**).
+3. Push all commits.
+4. Create a release in Github repository.
+   - Release name: e.g.) `1.0.0`
+   - Tag name: e.g.) `v1.0.0`
+   - Enter release note.
+   - Attach **.bin**, **.hex** for all targets (e.g. `kameleon-core.bin`, `kameleon-core.hex`)
 
 ## Release assets
 
