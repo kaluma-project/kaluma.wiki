@@ -11,7 +11,7 @@ Required packages:
 $ mkdir /usr/local/gcc-arm
 $ tar -xjf gcc-arm-none-eabi-6-2017-q1-update-mac.tar.bz2 -C /usr/local/gcc-arm
 
-# Update .bash_profile
+# Update .zshrc (for Catalina) or .bash_profile
 export PATH="/usr/local/gcc-arm/gcc-arm-none-eabi-6-2017-q1-update/arm-none-eabi/bin:/usr/local/gcc-arm/gcc-arm-none-eabi-6-2017-q1-update/bin:$PATH"
 
 # Check install
@@ -24,7 +24,7 @@ $ arm-none-eabi-gcc --version
 
 Recommended tools:
 * Visual Studo Code: https://code.visualstudio.com/
-* VSCode Extensions: `C/C++`, `Native Debug`, `cpplint`
+* VSCode Extensions: C/C++, Native Debug, cpplint
 
 
 C coding styles
