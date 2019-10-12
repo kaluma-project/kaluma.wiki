@@ -26,7 +26,7 @@ $ npm install
 $ make
 
 # or specify target
-$ make TARGET=stm32f4discovery
+$ make TARGET=kameleon-core
 ```
 
 You can find `kameleon.elf`, `kameleon.bin` in `/build` folder.
