@@ -29,7 +29,7 @@ $ make
 $ make TARGET=kameleon-core
 ```
 
-You can find `kameleon.elf`, `kameleon.bin` in `/build` folder.
+You can find `<TARGET_NAME>.elf`, `<TARGET_NAME>.bin` in `/build` folder.
 
 ### Flash
 
