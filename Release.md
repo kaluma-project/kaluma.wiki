@@ -7,8 +7,8 @@ Release Process
 3. Push all commits.
 4. Check corresponding **milestone** and **project board** is 100% done, and close it.
 5. Create a release in Github repository.
-   - Release name: e.g.) `1.0.0`
    - Tag name: e.g.) `v1.0.0`
+   - Release name: e.g.) `1.0.0`
    - Enter release note.
    - Attach **.bin**, **.hex** for all targets (e.g. `kameleon-core.bin`, `kameleon-core.hex`)
 6. Notify the new release
