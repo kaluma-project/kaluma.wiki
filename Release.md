@@ -18,3 +18,18 @@ Release Process
 ## Release assets
 
 All compiled binaries for all Kameleon-compatible boards should be uploaded as release assets. The unique identifier should be used for the asset file names. (ID of Kameleon Core is `kameleon-core`, so the asset file name for Kameleon Core board is `kameleon-core.bin` and `kameleon-core.hex`)
+
+## DFU in macOS
+
+- Install [`dfu-util`](http://dfu-util.sourceforge.net/)
+
+```sh
+$ brew install dfu-util
+```
+
+- Connect board in DFU mode (BOOT0 -> 3V3)
+- Upload .dfu file. ([ref](http://dfu-util.gnumonks.org/dfuse.html))
+
+```sh
+% dfu-util -a 0 -D kameleon-1.0.0.dfu
+```
