@@ -14,8 +14,7 @@ Currently only Linux (Ubuntu) and macOS are possible for build.
 ```sh
 $ git clone https://github.com/kaluma-project/kaluma.git
 $ cd kaluma
-$ git submodule init
-$ git submodule update
+$ git submodule update --init --recursive
 $ npm install
 ```
 
