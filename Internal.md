@@ -2,7 +2,7 @@
 
 ## Overall architecture
 
-Kameleon has a layered architecture like below:
+Kaluma has a layered architecture like below:
 
 ```
 +----------------------------------+
@@ -12,14 +12,14 @@ Kameleon has a layered architecture like below:
 +----------------------------------+
 | Hardware Neutral Interface       | # system.h, gpio.h, uart.h, ... (include/port/*.h)
 +----------------------------------+
-| Hardware Specific Implementation | # system.c, gpio.c, uart.c, ... (targets/boards/*)
+| Hardware Specific Implementation | # system.c, gpio.c, uart.c, ... (targets/*)
 +----------------------------------+
 ```
 
 ## Repository structure
 
 ```
-+ deps              # Dependencies
++ lib               # Libraries
 + include           # C Headers
   + port            # Hardware neutral interfaces
 + src               # C Implementations
@@ -27,11 +27,7 @@ Kameleon has a layered architecture like below:
   + modules         # JavaScript native modules
     + <module>      
 + targets           # Hardware specific implementations
-  + boards          # Specific hardware boards
-    + <target>
-  + shared          # Libraries shared by hardware targets
-    + drivers       # Hardware specific drivers
-    + middlewares   # Middlewares
+  + <target>
 + tools             # Build tools
 ```
 
@@ -39,10 +35,10 @@ Kameleon has a layered architecture like below:
 
 To port to a new hardware, HNI (Hardware neutral interfaces - `/include/port/*.h`) should be implemented.
 
-1. Create a folder in `targets/boards` (e.g. `esp32`).
-2. Implement all header files in `include/port/*.h`.
-3. Create a makefile `Make.def`.
-4. Place driver libraries in `targets/drivers` if needed.
+1. Create a folder in `targets/<target-name>` (e.g. `targets/esp32`).
+2. Implement all header files in `include/port/*.h` into `targets/<target-name>/src/*.c`.
+3. Create a CMAKE file `target.cmake`.
+4. Put required libraries in `lib`.
 
 ## Entry point
 
