@@ -1,4 +1,4 @@
-- [Official Documentation](https://docs.kameleon.io/)
+- [Official Docs](https://docs.kaluma.io/)
 - [Build](Build)
 - [Release](Release)
 - [Supported Targets](Supported-Targets)
