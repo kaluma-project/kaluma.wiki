@@ -1,7 +1,7 @@
 Release Process
 ===============
 
-1. Set version name `KALUMA_VERSION` in `/include/kaluma_config.h`.
+1. Set version name `set(VER "<version>")` in `CMakeLists.txt`.
    - [Semver](https://semver.org/) should be used for version name. (e.g. `1.0.0-beta.1`, `1.0.0`, `1.1.0`, ...)
 2. Build all binaries (**.uf2**, **.bin**) for all [official targets](Supported-Targets). (e.g. **rpi-pico**).
 3. Push all commits.
