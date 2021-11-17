@@ -19,11 +19,11 @@ $ cd kaluma
 # init & update git submodules
 $ git submodule update --init
 
-# intall npm modules
+# install npm modules
 $ npm install
 ```
 
-If you try to build `rpi-pico` target, do below:
+If you try to build `rp2` target's `pico` board, do below:
 
 ```sh
 # init & update git submodules for pico-sdk
@@ -37,8 +37,9 @@ $ cd ../..
 Build using a `build.js` script:
 
 ```sh
-$ node build --target=<TARGET>
-# ex) node build --target=rpi-pico
+$ node build --target=<TARGET> --board=<BOARD>
+# ex) node build --target=rp2 --board=pico
+# ex) node build (rp2-pico is default)
 ```
 
 Alternatively use CMAKE:
@@ -46,7 +47,7 @@ Alternatively use CMAKE:
 ```sh
 $ mkdir build # if not exist
 $ cd build
-$ cmake .. -DTARGET=rpi-pico
+$ cmake .. -DTARGET=rp2 -DBOARD=pico
 $ make
 ```
 
