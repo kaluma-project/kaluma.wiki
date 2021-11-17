@@ -10,9 +10,6 @@ Release Process
    - Tag name: e.g.) `v1.0.0`
    - Release name: e.g.) `1.0.0`
    - Enter release note.
-   - Attach `.uf2`, `.bin` for all targets and boards (e.g. `kaluma-rp2-pico-1.0.0.uf2`)
+   - Attach `.uf2`, `.bin` for all targets and boards as release assets (e.g. `kaluma-rp2-pico-1.0.0.uf2`)
 6. Notify the new release
 
-## Release assets
-
-All compiled binaries (`.uf2` or `.bin`) for all target boards should be uploaded as release assets. The unique identifier should be used for the asset file names.
