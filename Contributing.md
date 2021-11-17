@@ -8,7 +8,7 @@ Required packages:
 
 Recommended tools:
 * Visual Studo Code: https://code.visualstudio.com/
-* VSCode Extensions: C/C++, Native Debug, cpplint
+* VSCode Extensions: C/C++, Native Debug
 
 
 C coding styles
