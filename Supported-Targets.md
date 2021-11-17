@@ -1,4 +1,3 @@
-Supported Targets
-=================
+## rp2
 
-- [Raspberry Pi Pico](https://github.com/kaluma-project/kaluma/tree/master/targets/rpi-pico)
+- `pico` ([Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/))
