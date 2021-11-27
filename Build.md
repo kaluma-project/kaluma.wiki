@@ -34,12 +34,12 @@ $ cd ../..
 
 ### Build
 
-Build using a `build.js` script:
+Build using a `build.js` script (all arguments are optional):
 
 ```sh
-$ node build --target=<TARGET> --board=<BOARD>
-# ex) node build --target=rp2 --board=pico
+$ node build --target=<TARGET> --board=<BOARD> --modules=<MODULES>
 # ex) node build (rp2-pico is default)
+# ex) node build --target=rp2 --board=pico --modules="events;gpio;i2c;...;startup"
 ```
 
 Alternatively use CMAKE:
@@ -47,7 +47,9 @@ Alternatively use CMAKE:
 ```sh
 $ mkdir build # if not exist
 $ cd build
-$ cmake .. -DTARGET=rp2 -DBOARD=pico
+$ cmake ..
+# or, you can specify parameters
+# $ cmake .. -DTARGET=rp2 -DBOARD=pico -DMODULES=events;gpio;...;startup
 $ make
 ```
 
