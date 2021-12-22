@@ -4,4 +4,3 @@
 - [Supported Targets](Supported-Targets)
 - [Contributing](Contributing)
 - [Internal](Internal)
-- [Design Principles](Design-Principles)
