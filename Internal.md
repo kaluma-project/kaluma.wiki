@@ -3,14 +3,6 @@
 
 ## Overall architecture
 
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
-
 Kaluma has a layered architecture as below:
 
 ```
