@@ -1,4 +1,4 @@
-- [Official Docs](https://docs.kaluma.io/)
+- [Official Docs](https://kalumajs.org/docs/)
 - [Build](Build)
 - [Release](Release)
 - [Supported Targets](Supported-Targets)
