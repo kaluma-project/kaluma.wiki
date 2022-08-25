@@ -34,6 +34,15 @@ $ cd ../..
 
 ### Build
 
+Before to build, let check all are installed properly:
+
+```sh
+$ arm-none-eabi-gcc --version. # check gcc arm
+$ python -v                    # check python  
+$ cmake --version              # check cmake
+$ node --version               # check node.js
+```
+
 Build using a `build.js` script (all arguments are optional):
 
 ```sh
