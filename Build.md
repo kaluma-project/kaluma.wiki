@@ -34,7 +34,7 @@ $ cd ../..
 
 ### Build
 
-Before to build, let check all are installed properly:
+Before to build, let's check all are installed properly:
 
 ```sh
 $ arm-none-eabi-gcc --version. # check gcc arm
