@@ -28,7 +28,7 @@ If you try to build `rp2` target's `pico` board, do below:
 ```sh
 # init & update git submodules for pico-sdk
 $ cd lib/pico-sdk
-$ git subomdule update --init
+$ git submodule update --init
 $ cd ../..
 ```
 
