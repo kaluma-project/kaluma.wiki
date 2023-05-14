@@ -26,10 +26,8 @@ $ npm install
 If you try to build `rp2` target's `pico` board, do below:
 
 ```sh
-# init & update git submodules for pico-sdk
-$ cd lib/pico-sdk
-$ git submodule update --init
-$ cd ../..
+# init & update git submodules for pico-sdk and others
+$ git submodule update --init --recursive
 ```
 
 ### Build
