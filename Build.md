@@ -36,7 +36,7 @@ Before to build, let's check all are installed properly:
 
 ```sh
 $ arm-none-eabi-gcc --version. # check gcc arm
-$ python -v                    # check python  
+$ python --version             # check python  
 $ cmake --version              # check cmake
 $ node --version               # check node.js
 ```
