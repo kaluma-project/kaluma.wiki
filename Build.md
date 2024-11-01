@@ -35,7 +35,7 @@ $ git submodule update --init --recursive
 Before to build, let's check all are installed properly:
 
 ```sh
-$ arm-none-eabi-gcc --version. # check gcc arm
+$ arm-none-eabi-gcc --version # check gcc arm
 $ python --version             # check python  
 $ cmake --version              # check cmake
 $ node --version               # check node.js
