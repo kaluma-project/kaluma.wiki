@@ -17,7 +17,7 @@ $ git clone https://github.com/kaluma-project/kaluma.git
 $ cd kaluma
 
 # init & update git submodules
-$ git submodule update --init
+$ git submodule update --init --recursive
 
 # install npm modules
 $ npm install
